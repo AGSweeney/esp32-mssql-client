@@ -1,0 +1,30 @@
+# ESP-IDF build system
+build/
+dependencies.lock
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled binaries
+*.bin
+*.elf
+*.map
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# ESP-IDF specific
+sdkconfig.old
+sdkconfig.defaults.old
